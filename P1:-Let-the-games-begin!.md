@@ -12,3 +12,4 @@ This is the first project milestone and serves as an update to the state of the 
 6. Traceability Link Matrix - **TBS**
 7. [Output of Scrum Ceremonies](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/7-%20Scrum%20%26%20Task%20Records/Sprint1.md)
 8. Presentation
+9. Peer Evaluation - Submitted individually and not available for review
