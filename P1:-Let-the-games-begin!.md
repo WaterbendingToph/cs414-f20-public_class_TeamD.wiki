@@ -1,4 +1,4 @@
-# P1: Let the games begin! (8/24/20 - 9/28/20)
+# (8/24/20 - 9/28/20)
 
 ## Summary
 This is the first project milestone and serves as an update to the state of the project through the first five weeks of the semester. This milestone has six deliverables, listed below. These deliverables are focused on project setup and prioritization of tasks.
