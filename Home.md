@@ -6,13 +6,12 @@ This repository is the home of coursework for public_class_TeamD in the Fall 202
 ## Project
 The semester project is focused on developing a software system to play [Omega Chess](https://en.wikipedia.org/wiki/Omega_Chess). The project is broken up into three sections, P1, P2, and P3. P1 and P2 are project updates and P3 is the final project delivery. For each section, project deliverables are provided in the associated wiki page linked below. 
 
-### P1: Let the games begin!
+### [P1: Let the games begin!](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/wiki/P1:-Let-the-games-begin!)
 * P1 Deliverables
-  * User stories and Tasks
-  * Kanban Board
-  * Design Artifacts
-  * Output of Scrum Ceremonies
+  * [User stories and Tasks](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/1-%20User%20stories%20and%20tasks/P1%20User%20Stories.md)
+  * [Kanban Board](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/wiki/_new#workspaces/cs414-f20-public-class-teamd-5f515ce4b0b1cb001220e5f7/board?repos=292679509)
+  * [Design Artifacts](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/3-%20Design%20Artifacts/design.md)
+  * [Output of Scrum Ceremonies](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/7-%20Scrum%20%26%20Task%20Records/Sprint1.md)
   * Presentation
-  * Peer Evaluation
 ### P2: TBD
 ### P3: TBD
