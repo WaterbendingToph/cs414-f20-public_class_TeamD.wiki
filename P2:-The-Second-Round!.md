@@ -10,5 +10,6 @@ This is the second project milestone and serves as an update to the state of the
 4. [Source code](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD)
 5. Development Manual - **TBS**
 6. Traceability Link Matrix - **TBS**
-7. [Output of Scrum Ceremonies](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/7-%20Scrum%20%26%20Task%20Records/Sprint2.md)
+7. Output of Scrum Ceremonies
+  *[Sprint 2](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/7-%20Scrum%20%26%20Task%20Records/Sprint2.md)
 8. Presentation - **TBS**
