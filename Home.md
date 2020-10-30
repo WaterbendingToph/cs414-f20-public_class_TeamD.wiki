@@ -18,6 +18,8 @@ The semester project is focused on developing a software system to play [Omega C
   * [Design Artifacts](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/tree/master/3-%20Design%20Artifacts)
   * [Source code](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/tree/master/src)
   * [Development Manual](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/5-%20Development%20Manual/contributing.md)
-  * [Output of Scrum Ceremonies](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/7-%20Scrum%20%26%20Task%20Records/Sprint2.md)
+  * Output of Scrum Ceremonies
+    * [Sprint 2](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/7-%20Scrum%20%26%20Task%20Records/Sprint2.md)
+    * [Sprint 3](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/7-%20Scrum%20%26%20Task%20Records/Sprint3.md)
   * [Presentation]()
 ### [P3: TBS](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/wiki/P3:-TBS)
