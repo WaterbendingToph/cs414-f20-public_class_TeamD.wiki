@@ -8,7 +8,7 @@ This is the second project milestone and serves as an update to the state of the
 2. [Kanban(ZenHub) Board](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/wiki/_new#workspaces/cs414-f20-public-class-teamd-5f515ce4b0b1cb001220e5f7/board?repos=292679509)
 3. [Design Artifacts](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/tree/master/3-%20Design%20Artifacts)
 4. [Source code](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD)
-5. Development Manual - **TBS**
+5. [Development Manual](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/5-%20Development%20Manual/contributing.md)
 6. Traceability Link Matrix - **TBS**
 7. Output of Scrum Ceremonies
     * [Sprint 2](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/7-%20Scrum%20%26%20Task%20Records/Sprint2.md)
