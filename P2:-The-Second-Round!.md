@@ -13,4 +13,4 @@ This is the second project milestone and serves as an update to the state of the
 7. Output of Scrum Ceremonies
     * [Sprint 2](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/7-%20Scrum%20%26%20Task%20Records/Sprint2.md)
     * [Sprint 3](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/7-%20Scrum%20%26%20Task%20Records/Sprint3.md)
-8. Presentation - **TBS**
+8. [Presentation](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/8-%20Presentation/P2%20Presentation.pptx)
