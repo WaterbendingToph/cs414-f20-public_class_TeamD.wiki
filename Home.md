@@ -14,7 +14,7 @@ The semester project is focused on developing a software system to play [Omega C
   * [Presentation](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/8-%20Presentation/P1%20Presentation.pptx)
 ### [P2: The Second Round!](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/wiki/P2:-The-Second-Round!)
   * [User stories and Tasks](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/1-%20User%20stories%20and%20tasks/P2_User_Stories.md)
-  * [Kanban Board](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/wiki/_new#workspaces/cs414-f20-public-class-teamd-5f515ce4b0b1cb001220e5f7/board?repos=292679509)
+  * [Kanban Board](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/tree/master/2-%20Kanban%20Screenshots)
   * [Design Artifacts](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/tree/master/3-%20Design%20Artifacts)
   * [Source code](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/tree/master/src)
   * [Development Manual](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/5-%20Development%20Manual/contributing.md)
