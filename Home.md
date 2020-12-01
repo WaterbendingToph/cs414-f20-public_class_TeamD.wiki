@@ -25,11 +25,15 @@ The semester project is focused on developing a software system to play [Omega C
   * [Presentation](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/8-%20Presentation/P2%20Presentation.pptx)
 ### [P3: That's (almost) all, folks!](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/wiki/P3:-That's-(almost)-all,-folks!)
   * [User stories and Tasks](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/1-%20User%20stories%20and%20tasks/P2_User_Stories.md)
-  * [Kanban Board](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/tree/master/2-%20Kanban%20Screenshots)
+  * Kanban Board
+    * [Week 1](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/2-%20Kanban%20Screenshots/Screenshot%208%20(November%206%2C%202020).png)
+    * [Week 2](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/2-%20Kanban%20Screenshots/Screenshot%209%20(November%2013%2C%202020).png)
+    * [Week 3](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/2-%20Kanban%20Screenshots/Screenshot%2010%20(November%2020%2C%202020).png)
+    * [Week 3a - Fall Break]
+    * Week 1 - TBS
   * [Design Artifacts](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/tree/master/3-%20Design%20Artifacts)
   * [Source code](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/tree/master/src)
   * [Development Manual](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/5-%20Development%20Manual/contributing.md)
   * [Traceability Link Matrix](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/tree/master/6-%20Traceability%20link%20matrix)
-  * Output of Scrum Ceremonies
-    * [Sprint 4](TBD)
-  * [Presentation](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/8-%20Presentation/P2%20Presentation.pptx)
+  * Output of Scrum Ceremonies - TBS
+  * Presentation - TBS
