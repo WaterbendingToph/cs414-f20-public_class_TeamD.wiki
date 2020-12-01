@@ -23,4 +23,4 @@ The semester project is focused on developing a software system to play [Omega C
     * [Sprint 2](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/7-%20Scrum%20%26%20Task%20Records/Sprint2.md)
     * [Sprint 3](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/7-%20Scrum%20%26%20Task%20Records/Sprint3.md)
   * [Presentation](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/8-%20Presentation/P2%20Presentation.pptx)
-### [P3: TBS](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/wiki/P3:-TBS)
+### [P3: That's (almost) all, folks!](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/wiki/P3:-TBS)
