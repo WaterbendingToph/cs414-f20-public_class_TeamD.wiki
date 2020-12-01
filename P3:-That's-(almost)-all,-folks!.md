@@ -14,6 +14,6 @@ This is the third project milestone and serves as the final project delivery for
 3. [Design Artifacts](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/tree/master/3-%20Design%20Artifacts)
 4. [Source code](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/tree/master/src)
 5. [Development Manual](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/5-%20Development%20Manual/contributing.md)
-6. [Traceability Link Matrix](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/tree/master/6-%20Traceability%20link%20matrix)
+6. [Traceability Link Matrix](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/6-%20Traceability%20link%20matrix/Traceability%20Link%20Matrix.xlsx)
 7. [Output of Scrum Ceremonies] - TBS
 8. [Presentation] - TBS
