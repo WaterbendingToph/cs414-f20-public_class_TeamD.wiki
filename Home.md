@@ -31,6 +31,5 @@ The semester project is focused on developing a software system to play [Omega C
   * [Development Manual](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/5-%20Development%20Manual/contributing.md)
   * [Traceability Link Matrix](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/tree/master/6-%20Traceability%20link%20matrix)
   * Output of Scrum Ceremonies
-    * [Sprint 2](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/7-%20Scrum%20%26%20Task%20Records/Sprint2.md)
-    * [Sprint 3](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/7-%20Scrum%20%26%20Task%20Records/Sprint3.md)
+    * [Sprint 4](TBD)
   * [Presentation](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/8-%20Presentation/P2%20Presentation.pptx)
