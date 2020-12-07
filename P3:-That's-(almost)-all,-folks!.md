@@ -4,7 +4,7 @@
 This is the third project milestone and serves as the final project delivery for the course. It covers week 11 through week 16 (the end of the semester.)
 
 ## P3 Deliverables
-1. [User Stories and Tasks](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/1-%20User%20stories%20and%20tasks/P2_User_Stories.md)
+1. [User Stories and Tasks](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/1-%20User%20stories%20and%20tasks/P3%20User%20Stories.md)
 2. Kanban Board
     * [Week 1](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/2-%20Kanban%20Screenshots/Screenshot%208%20(November%206%2C%202020).png)
     * [Week 2](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/2-%20Kanban%20Screenshots/Screenshot%209%20(November%2013%2C%202020).png)
@@ -15,6 +15,6 @@ This is the third project milestone and serves as the final project delivery for
     * [Class Diagram](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/3-%20Design%20Artifacts/P3%20Class%20Diagram%20(Dec%206%2C%202020).png)
 4. [Source code](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/tree/master/src)
 5. [Development Manual](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/5-%20Development%20Manual/contributing.md)
-6. [Traceability Link Matrix](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/6-%20Traceability%20link%20matrix/Traceability%20Link%20Matrix.xlsx)
-7. [Output of Scrum Ceremonies] - TBS
+6. [Traceability Link Matrix](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/6-%20Traceability%20link%20matrix/Traceability%20Link%20Matrix%20(P3).xlsx)
+7. [Output of Scrum Ceremonies](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/7-%20Scrum%20%26%20Task%20Records/Sprint4.md)
 8. [Presentation] - TBS
