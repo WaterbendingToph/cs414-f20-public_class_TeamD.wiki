@@ -18,4 +18,4 @@ This is the third project milestone and serves as the final project delivery for
 5. [Development Manual](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/5-%20Development%20Manual/contributing.md)
 6. [Traceability Link Matrix](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/6-%20Traceability%20link%20matrix/Traceability%20Link%20Matrix%20(P3).xlsx)
 7. [Output of Scrum Ceremonies](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/7-%20Scrum%20%26%20Task%20Records/Sprint4.md)
-8. [Presentation] - TBS
+8. [Presentation](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/8-%20Presentation/P3%20Presentation.pptx)
