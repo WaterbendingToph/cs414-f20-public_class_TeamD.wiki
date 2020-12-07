@@ -12,6 +12,7 @@ This is the third project milestone and serves as the final project delivery for
     * [Week 3a - Fall Break](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/2-%20Kanban%20Screenshots/Screenshot%2011%20(late)%20(December%201%2C%202020).png)
     * [Week 4]
 3. [Design Artifacts](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/tree/master/3-%20Design%20Artifacts)
+    * [Class Diagram](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/3-%20Design%20Artifacts/P3%20Class%20Diagram%20(Dec%206%2C%202020).png)
 4. [Source code](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/tree/master/src)
 5. [Development Manual](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/5-%20Development%20Manual/contributing.md)
 6. [Traceability Link Matrix](https://github.com/WaterbendingToph/cs414-f20-public_class_TeamD/blob/master/6-%20Traceability%20link%20matrix/Traceability%20Link%20Matrix.xlsx)
